@@ -1,0 +1,23 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit secrets (if you add API keys/passwords later, keep config.toml tracked)
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# VS Code & OS-specific files
+.vscode/
+.DS_Store
+Thumbs.db
